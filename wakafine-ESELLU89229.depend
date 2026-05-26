@@ -1,0 +1,63 @@
+# depslib dependency file v1.0
+1779529678 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\main.cpp
+	"WakaFineSystem.h"
+
+1779536633 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\wakafinesystem.h
+	<vector>
+	<string>
+	"Admin.h"
+	"Passenger.h"
+	"Bus.h"
+	"Route.h"
+	"Trip.h"
+	"Ticket.h"
+
+1779529678 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\admin.h
+	<string>
+	<iostream>
+
+1779529678 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\passenger.h
+	<string>
+	<iostream>
+
+1779529678 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\bus.h
+	<string>
+	<iostream>
+
+1779529678 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\route.h
+	<string>
+	<iostream>
+
+1779536633 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\ticket.h
+	<iostream>
+	<string>
+
+1779529678 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\admin.cpp
+	"Admin.h"
+
+1779529678 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\bus.cpp
+	"Bus.h"
+
+1779529678 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\passenger.cpp
+	"Passenger.h"
+
+1779529678 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\route.cpp
+	"Route.h"
+
+1779536634 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\ticket.cpp
+	"Ticket.h"
+
+1779536633 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\wakafinesystem.cpp
+	"WakaFineSystem.h"
+	<iostream>
+	<fstream>
+	<sstream>
+	<limits>
+
+1779536633 c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\include\trip.h
+	<string>
+	<iostream>
+
+1779536634 source:c:\users\emmanuel sellu\desktop\wakafine\wakafine-esellu89229\src\trip.cpp
+	"Trip.h"
+
